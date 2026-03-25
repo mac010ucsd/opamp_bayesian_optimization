@@ -1,0 +1,8 @@
+.meas gain max db(v(out)/v(in)):
+     (   5.65882,   2.57939) (at Frequency=1778.28)
+.meas cur param i(v1):
+     (-3.32216e-09,9.40516e-07)
+.meas gx find frequency when mag(v(out)/v(in))=1:
+     (   11.1742,         0)
+.meas phs find phase(v(out)/v(in)) when mag(v(out)/v(in))=1:
+     (  -3.73568,         0)
